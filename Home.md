@@ -7,4 +7,4 @@ Electrophysiological Source Imaging (ESI) is the technical term encompassing the
 
 * the [README](https://github.com/CCC-members/BC-VARETA_Toolbox/blob/master/README.md) file for the current release
 * the [[FAQ]](https://github.com/CCC-members/BC-VARETA_Toolbox/wiki/FAQ) and
-* the [[Installation and Usage Instructions]](https://github.com/CCC-members/CiftiStorm/wiki/Installation-and-Usage-Instructions) guide
+* the [[Installation and Usage Instructions]](https://github.com/CCC-members/BC-VARETA_Toolbox/wiki/Installation-and-Usage-Instructions) guide
