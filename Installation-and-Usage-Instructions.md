@@ -1,12 +1,13 @@
-# Prerequisities
+## Prerequisities
 
-# Download BC-VARETA Toolbox
+## Download BC-VARETA Toolbox
 
-# Download the test data
+## Parameters configuration
 
-# Parameters configuration
+## Run the BC-VARETA Toolbox
+### By graphical interface
+>     Main
+### Run in bash mode
+>     Main nogui
 
-# Run the BC-VARETA Toolbox
->     Main % To run by graphical interface
-or 
->     Main nogui % to run in bash mode
+## Download and run the test data
