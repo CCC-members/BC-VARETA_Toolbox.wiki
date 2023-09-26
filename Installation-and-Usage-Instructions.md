@@ -8,9 +8,11 @@ Clone or download from [here](https://github.com/CCC-members/BC-VARETA_Toolbox/t
 3. Activation level params [[File]](https://github.com/CCC-members/BC-VARETA_Toolbox/blob/master/bcv_properties/activation_params.json)
 4. Connectivity level params [[File]](https://github.com/CCC-members/BC-VARETA_Toolbox/blob/master/bcv_properties/connectivity_params.json) 
 ## Run the BC-VARETA Toolbox
-### By graphical interface
+1. By graphical interface
 >     Main
-### Run in bash mode
+2. Run in bash mode
 >     Main nogui
+3. Run the test data from LiveScript
+>     Main_live.mlx
 
 ## Download and run the test data
