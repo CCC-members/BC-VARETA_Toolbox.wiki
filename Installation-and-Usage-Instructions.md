@@ -16,7 +16,7 @@ Clone or download from [here](https://github.com/CCC-members/BC-VARETA_Toolbox/t
 >     bccareta_live.mlx
 
 ## Download and run the test data
-1. Download [BC-VARETA Test data](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EX5ZZeE9-u1AhUevZYQmzTgBRNpfVWJ27nfoqEFRunOsJw?e=0m5VPH)
+1. Download [BC-VARETA Test data](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EX5ZZeE9-u1AhUevZYQmzTgBRNpfVWJ27nfoqEFRunOsJw?e=0m5VPH&download=1)
 2. Unzip the file BC-VARETA_Test_data.zip
 3. Follow the default configuration [here]()
 4. Run the command
