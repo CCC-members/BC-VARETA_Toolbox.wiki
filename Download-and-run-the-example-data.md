@@ -1,2 +1,3 @@
-### [Get the test data](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EX5ZZeE9-u1AhUevZYQmzTgBRNpfVWJ27nfoqEFRunOsJw?e=WbSOlL&download=1)
-### [Test data configuration](https://github.com/CCC-members/BC-VARETA_Toolbox/wiki/Test-data-configuration)
+# Download the test data
+## [Get the test data](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EX5ZZeE9-u1AhUevZYQmzTgBRNpfVWJ27nfoqEFRunOsJw?e=WbSOlL&download=1)
+# Test data configuration
