@@ -1,4 +1,5 @@
 # [Home](https://github.com/CCC-members/BC-VARETA_Toolbox/wiki)
 ## [Installation and Usage Instructions](https://github.com/CCC-members/BC-VARETA_Toolbox/wiki/Installation-and-Usage-Instructions)
 ## [Download and run the example data](https://github.com/CCC-members/BC-VARETA_Toolbox/wiki/Download-and-run-the-example-data)
-### [Test data configuration]()
+### [Get the test data](https://lstneuro-my.sharepoint.com/:u:/g/personal/ariosky_neuroinformatics-collaboratory_org/EX5ZZeE9-u1AhUevZYQmzTgBRNpfVWJ27nfoqEFRunOsJw?e=WbSOlL)
+### [Test data configuration](https://github.com/CCC-members/BC-VARETA_Toolbox/wiki/Test-data-configuration)
