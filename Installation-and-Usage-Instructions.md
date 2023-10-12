@@ -9,10 +9,10 @@ Clone or download from [here](https://github.com/CCC-members/BC-VARETA_Toolbox/t
 4. Connectivity level params [[File]](https://github.com/CCC-members/BC-VARETA_Toolbox/blob/master/bcv_properties/connectivity_params.json) 
 ## Run the BC-VARETA Toolbox
 1. By graphical interface
->     Main
+>     bcvareta
 2. Run in bash mode
->     Main nogui
+>     bcvarate nogui
 3. Run the test data from LiveScript
->     Main_live.mlx
+>     bccareta_live.mlx
 
 ## Download and run the test data
